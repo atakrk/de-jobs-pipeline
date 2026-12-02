@@ -1,0 +1,35 @@
+skill_key,display_name,category,postings,postings_with_text,pct_of_postings
+python,Python,language,242,368,65.8
+sql,SQL,language,227,368,61.7
+etl,ETL / ELT,concept,201,368,54.6
+azure,Azure,cloud,120,368,32.6
+aws,AWS,cloud,83,368,22.6
+lakehouse,Data Lake / Lakehouse,concept,79,368,21.5
+spark,Spark,processing,79,368,21.5
+databricks,Databricks,platform,72,368,19.6
+warehouse,Data Warehouse,concept,72,368,19.6
+snowflake,Snowflake,warehouse,70,368,19.0
+powerbi,Power BI,bi,64,368,17.4
+dbt,dbt,transformation,57,368,15.5
+kubernetes,Kubernetes,platform,55,368,14.9
+sap,SAP,platform,54,368,14.7
+airflow,Airflow,orchestration,47,368,12.8
+gcp,Google Cloud,cloud,47,368,12.8
+kafka,Kafka,streaming,45,368,12.2
+terraform,Terraform,platform,43,368,11.7
+docker,Docker,platform,42,368,11.4
+java,Java,language,36,368,9.8
+fabric,Microsoft Fabric,platform,30,368,8.2
+datafactory,Azure Data Factory,orchestration,21,368,5.7
+postgres,PostgreSQL,database,20,368,5.4
+bigquery,BigQuery,warehouse,19,368,5.2
+oracle,Oracle,database,19,368,5.2
+sqlserver,SQL Server,database,19,368,5.2
+tableau,Tableau,bi,17,368,4.6
+scala,Scala,language,16,368,4.3
+dagster,Dagster,orchestration,15,368,4.1
+flink,Flink,streaming,12,368,3.3
+redshift,Redshift,warehouse,11,368,3.0
+synapse,Azure Synapse,warehouse,8,368,2.2
+mongodb,MongoDB,database,4,368,1.1
+looker,Looker,bi,3,368,0.8
