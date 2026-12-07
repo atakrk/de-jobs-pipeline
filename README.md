@@ -19,17 +19,17 @@ so any number here can be traced back to the run that produced it.
 
 <!-- FINDINGS:START -->
 
-*Postings still being advertised across the 6 daily runs from 2026-11-30 to 2026-12-06. A posting leaves these figures once the sources stop listing it, so this is what the market is asking for now rather than one morning's sample.*
+*Postings still being advertised across the 6 daily runs from 2026-12-02 to 2026-12-07. A posting leaves these figures once the sources stop listing it, so this is what the market is asking for now rather than one morning's sample.*
 
-**360 postings** after scope filtering, location validation and deduplication; **360** of them carry a description long enough to read requirements from. Every percentage on this page is a share of those 360.
+**361 postings** after scope filtering, location validation and deduplication; **361** of them carry a description long enough to read requirements from. Every percentage on this page is a share of those 361.
 
 ### Cloud platforms
 
 | | share of postings |
 | --- | --- |
-| Azure | 33.3% |
-| AWS | 22.5% |
-| Google Cloud | 11.9% |
+| Azure | 33.8% |
+| AWS | 22.7% |
+| Google Cloud | 12.5% |
 
 Azure appears **1.5×** as often as AWS.
 
@@ -39,14 +39,14 @@ Stages in the order the pipeline applies them. The last row is the denominator a
 
 | stage | unit | records | of previous | of rows read |
 | --- | --- | ---: | ---: | ---: |
-| rows read | posting-run | 75,148 | — | 100.0% |
-| distinct postings | posting-run | 68,382 | 91.0% | 91.0% |
-| title in scope | posting-run | 12,269 | 17.9% | 16.3% |
-| in germany | posting-run | 9,096 | 74.1% | 12.1% |
-| latest snapshot | posting | 726 | 8.0% \* | 1.0% |
-| still advertised | posting | 384 | 52.9% | 0.5% |
-| deduplicated | posting | 360 | 93.8% | 0.5% |
-| with description | posting | 360 | 100.0% | 0.5% |
+| rows read | posting-run | 75,223 | — | 100.0% |
+| distinct postings | posting-run | 68,443 | 91.0% | 91.0% |
+| title in scope | posting-run | 12,312 | 18.0% | 16.4% |
+| in germany | posting-run | 9,113 | 74.0% | 12.1% |
+| latest snapshot | posting | 733 | 8.0% \* | 1.0% |
+| still advertised | posting | 383 | 52.3% | 0.5% |
+| deduplicated | posting | 361 | 94.3% | 0.5% |
+| with description | posting | 361 | 100.0% | 0.5% |
 
 \* The unit changes at **latest snapshot**: the several daily records of one posting collapse into one. Nothing is rejected there, so 8.0% is that collapse and not a survival rate.
 
@@ -54,7 +54,7 @@ Stages in the order the pipeline applies them. The last row is the denominator a
 
 | requires German | mentions English, no German requirement | neither stated |
 | --- | --- | --- |
-| **45.3%** | **28.6%** | **26.1%** |
+| **45.7%** | **28.3%** | **26.0%** |
 
 <!-- FINDINGS:END -->
 
