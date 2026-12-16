@@ -1,35 +1,35 @@
 skill_key,display_name,category,postings,postings_with_text,pct_of_postings
-python,Python,language,246,373,66.0
-sql,SQL,language,243,373,65.1
-etl,ETL / ELT,concept,205,373,55.0
-azure,Azure,cloud,138,373,37.0
-databricks,Databricks,platform,93,373,24.9
-lakehouse,Data Lake / Lakehouse,concept,88,373,23.6
-aws,AWS,cloud,87,373,23.3
-spark,Spark,processing,86,373,23.1
-powerbi,Power BI,bi,81,373,21.7
-snowflake,Snowflake,warehouse,75,373,20.1
-warehouse,Data Warehouse,concept,68,373,18.2
-dbt,dbt,transformation,62,373,16.6
-sap,SAP,platform,51,373,13.7
-kubernetes,Kubernetes,platform,49,373,13.1
-gcp,Google Cloud,cloud,46,373,12.3
-airflow,Airflow,orchestration,44,373,11.8
-docker,Docker,platform,44,373,11.8
-terraform,Terraform,platform,44,373,11.8
-fabric,Microsoft Fabric,platform,42,373,11.3
-kafka,Kafka,streaming,40,373,10.7
-java,Java,language,31,373,8.3
-tableau,Tableau,bi,27,373,7.2
-datafactory,Azure Data Factory,orchestration,26,373,7.0
-bigquery,BigQuery,warehouse,22,373,5.9
-scala,Scala,language,19,373,5.1
-sqlserver,SQL Server,database,19,373,5.1
-postgres,PostgreSQL,database,18,373,4.8
-oracle,Oracle,database,14,373,3.8
-dagster,Dagster,orchestration,12,373,3.2
-synapse,Azure Synapse,warehouse,12,373,3.2
-redshift,Redshift,warehouse,9,373,2.4
-flink,Flink,streaming,7,373,1.9
-looker,Looker,bi,7,373,1.9
-mongodb,MongoDB,database,4,373,1.1
+python,Python,language,253,381,66.4
+sql,SQL,language,244,381,64.0
+etl,ETL / ELT,concept,210,381,55.1
+azure,Azure,cloud,143,381,37.5
+databricks,Databricks,platform,95,381,24.9
+lakehouse,Data Lake / Lakehouse,concept,90,381,23.6
+spark,Spark,processing,89,381,23.4
+aws,AWS,cloud,88,381,23.1
+powerbi,Power BI,bi,80,381,21.0
+snowflake,Snowflake,warehouse,73,381,19.2
+warehouse,Data Warehouse,concept,69,381,18.1
+dbt,dbt,transformation,64,381,16.8
+kubernetes,Kubernetes,platform,52,381,13.6
+sap,SAP,platform,51,381,13.4
+docker,Docker,platform,47,381,12.3
+gcp,Google Cloud,cloud,47,381,12.3
+airflow,Airflow,orchestration,46,381,12.1
+terraform,Terraform,platform,46,381,12.1
+kafka,Kafka,streaming,42,381,11.0
+fabric,Microsoft Fabric,platform,41,381,10.8
+java,Java,language,32,381,8.4
+datafactory,Azure Data Factory,orchestration,28,381,7.3
+tableau,Tableau,bi,27,381,7.1
+bigquery,BigQuery,warehouse,21,381,5.5
+scala,Scala,language,21,381,5.5
+sqlserver,SQL Server,database,19,381,5.0
+postgres,PostgreSQL,database,18,381,4.7
+oracle,Oracle,database,15,381,3.9
+dagster,Dagster,orchestration,13,381,3.4
+synapse,Azure Synapse,warehouse,11,381,2.9
+redshift,Redshift,warehouse,9,381,2.4
+flink,Flink,streaming,8,381,2.1
+looker,Looker,bi,7,381,1.8
+mongodb,MongoDB,database,4,381,1.0
