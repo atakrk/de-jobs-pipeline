@@ -2,75 +2,73 @@
 
 > What data engineering job postings in Germany ask for: tools, German-language requirements, cities and advertised salaries. Counted every morning from two public job APIs. Open source; every figure traces to a committed daily snapshot.
 
-Figures from the run of 20 December 2026, tracked daily since 11 September 2026. Every percentage is a share of the 403 currently advertised postings that carried a description to read.
+Figures from the run of 21 December 2026, tracked daily since 11 September 2026. Every percentage is a share of the 378 currently advertised postings that carried a description to read.
 
 ## Tools named in postings
 
 A posting counts once per tool, however often it names it.
 
-- Python (language): 65.0% (262 of 403)
-- SQL (language): 63.5% (256 of 403)
-- ETL / ELT (concept): 53.8% (217 of 403)
-- Azure (cloud): 35.5% (143 of 403)
-- Databricks (platform): 23.8% (96 of 403)
-- Spark (processing): 22.8% (92 of 403)
-- Data Lake / Lakehouse (concept): 21.8% (88 of 403)
-- AWS (cloud): 21.6% (87 of 403)
-- Power BI (bi): 20.8% (84 of 403)
-- Snowflake (warehouse): 17.6% (71 of 403)
-- Data Warehouse (concept): 17.6% (71 of 403)
-- dbt (transformation): 16.1% (65 of 403)
-- Kubernetes (platform): 13.4% (54 of 403)
-- SAP (platform): 12.7% (51 of 403)
-- Airflow (orchestration): 11.9% (48 of 403)
-- Docker (platform): 11.9% (48 of 403)
-- Google Cloud (cloud): 11.2% (45 of 403)
-- Terraform (platform): 10.9% (44 of 403)
-- Microsoft Fabric (platform): 10.7% (43 of 403)
-- Kafka (streaming): 10.7% (43 of 403)
-- Java (language): 7.9% (32 of 403)
-- Azure Data Factory (orchestration): 6.7% (27 of 403)
-- Tableau (bi): 6.5% (26 of 403)
-- BigQuery (warehouse): 5.2% (21 of 403)
-- PostgreSQL (database): 5.0% (20 of 403)
-- Scala (language): 4.7% (19 of 403)
-- SQL Server (database): 4.5% (18 of 403)
-- Oracle (database): 3.7% (15 of 403)
-- Dagster (orchestration): 3.2% (13 of 403)
-- Redshift (warehouse): 3.2% (13 of 403)
-- Flink (streaming): 2.5% (10 of 403)
-- Azure Synapse (warehouse): 2.2% (9 of 403)
-- Looker (bi): 1.7% (7 of 403)
-- MongoDB (database): 1.0% (4 of 403)
+- SQL (language): 63.8% (241 of 378)
+- Python (language): 63.5% (240 of 378)
+- ETL / ELT (concept): 54.8% (207 of 378)
+- Azure (cloud): 36.0% (136 of 378)
+- Databricks (platform): 24.1% (91 of 378)
+- Spark (processing): 22.5% (85 of 378)
+- AWS (cloud): 22.2% (84 of 378)
+- Data Lake / Lakehouse (concept): 21.2% (80 of 378)
+- Power BI (bi): 20.1% (76 of 378)
+- Data Warehouse (concept): 18.3% (69 of 378)
+- Snowflake (warehouse): 17.7% (67 of 378)
+- dbt (transformation): 15.9% (60 of 378)
+- Kubernetes (platform): 12.7% (48 of 378)
+- Docker (platform): 11.9% (45 of 378)
+- SAP (platform): 11.9% (45 of 378)
+- Google Cloud (cloud): 11.1% (42 of 378)
+- Airflow (orchestration): 10.8% (41 of 378)
+- Terraform (platform): 10.8% (41 of 378)
+- Kafka (streaming): 10.3% (39 of 378)
+- Microsoft Fabric (platform): 9.3% (35 of 378)
+- Java (language): 7.7% (29 of 378)
+- Azure Data Factory (orchestration): 6.3% (24 of 378)
+- Tableau (bi): 5.6% (21 of 378)
+- BigQuery (warehouse): 5.0% (19 of 378)
+- Scala (language): 5.0% (19 of 378)
+- PostgreSQL (database): 4.8% (18 of 378)
+- SQL Server (database): 4.8% (18 of 378)
+- Oracle (database): 4.2% (16 of 378)
+- Redshift (warehouse): 3.4% (13 of 378)
+- Dagster (orchestration): 3.2% (12 of 378)
+- Flink (streaming): 2.4% (9 of 378)
+- Azure Synapse (warehouse): 1.9% (7 of 378)
+- Looker (bi): 1.6% (6 of 378)
+- MongoDB (database): 1.1% (4 of 378)
 
 ## German-language requirement
 
 Only an explicit competency phrase counts as requiring German, and most German postings are written in German regardless, so the German shares are floors, not ceilings.
 
-- All postings: 43.4% (175 of 403) state a German requirement; 34.5% (139 of 403) mention English without requiring German
-- Bundesagentur für Arbeit: 45.4% (157 of 346) state a German requirement; 29.5% (102 of 346) mention English without requiring German
-- Arbeitnow: 31.6% (18 of 57) state a German requirement; 64.9% (37 of 57) mention English without requiring German
+- All postings: 43.4% (164 of 378) state a German requirement; 33.9% (128 of 378) mention English without requiring German
+- Bundesagentur für Arbeit: 45.8% (152 of 332) state a German requirement; 29.2% (97 of 332) mention English without requiring German
+- Arbeitnow: 26.1% (12 of 46) state a German requirement; 67.4% (31 of 46) mention English without requiring German
 
 ## Median advertised salary by tool
 
 Advertised, not paid. Only a minority of postings state a salary, tools with fewer than three that do are left out, and n is the number of postings each median is taken over.
 
-- BigQuery: €70,000 to €87,000 (n=3)
 - dbt: €70,000 to €85,000 (n=3)
-- Java: €70,000 to €87,500 (n=4)
-- Kubernetes: €70,000 to €87,000 (n=3)
+- Java: €70,000 to €85,000 (n=3)
 - Google Cloud: €67,500 to €86,500 (n=4)
+- Data Lake / Lakehouse: €67,500 to €81,500 (n=6)
 - Azure: €65,000 to €80,000 (n=13)
 - Databricks: €65,000 to €83,000 (n=8)
-- ETL / ELT: €65,000 to €81,000 (n=19)
-- Kafka: €65,000 to €87,000 (n=5)
+- Kafka: €65,000 to €85,000 (n=3)
 - SAP: €65,000 to €82,000 (n=5)
-- Spark: €65,000 to €85,000 (n=9)
+- Spark: €65,000 to €85,000 (n=7)
 - AWS: €62,500 to €82,500 (n=6)
-- Data Lake / Lakehouse: €62,500 to €81,500 (n=8)
-- SQL: €62,500 to €80,500 (n=16)
+- ETL / ELT: €62,500 to €80,500 (n=18)
 - Data Warehouse: €62,500 to €81,000 (n=6)
-- Python: €60,000 to €80,000 (n=18)
+- Python: €60,000 to €80,000 (n=15)
+- SQL: €60,000 to €80,000 (n=15)
 - Azure Data Factory: €55,000 to €79,000 (n=3)
 - Power BI: €55,000 to €79,000 (n=7)
 - Terraform: €55,000 to €75,000 (n=3)
@@ -79,18 +77,18 @@ Advertised, not paid. Only a minority of postings state a salary, tools with few
 
 ## Cities with the most postings
 
-- Berlin: 42 postings
-- München: 38 postings
-- Köln: 24 postings
-- Frankfurt am Main: 22 postings
+- München: 35 postings
+- Berlin: 32 postings
+- Frankfurt am Main: 23 postings
 - Hamburg: 22 postings
-- Unknown: 20 postings
-- Stuttgart: 16 postings
-- Düsseldorf: 15 postings
-- Ratingen: 7 postings
+- Köln: 22 postings
+- Unknown: 19 postings
+- Stuttgart: 18 postings
+- Düsseldorf: 14 postings
 - Donauwörth: 6 postings
-- Erlangen: 6 postings
 - Münster, Westfalen: 6 postings
+- Nürnberg, Mittelfranken: 6 postings
+- Burgwedel: 5 postings
 
 ## Method
 
