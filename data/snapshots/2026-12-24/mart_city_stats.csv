@@ -1,0 +1,51 @@
+city,region,postings,home_office_postings,postings_with_salary,median_salary_from
+München,BAYERN,41,3,0,
+Berlin,BERLIN,39,9,3,55000
+Frankfurt am Main,HESSEN,24,4,1,70000
+Köln,NORDRHEIN_WESTFALEN,20,2,2,58000
+Hamburg,HAMBURG,19,4,1,70000
+Unknown,,18,5,2,72500
+Düsseldorf,NORDRHEIN_WESTFALEN,16,4,1,65000
+Stuttgart,BADEN_WUERTTEMBERG,16,3,1,70000
+Burgwedel,NIEDERSACHSEN,6,1,0,
+Donauwörth,BAYERN,6,0,3,62000
+"Münster, Westfalen",NORDRHEIN_WESTFALEN,6,4,2,60000
+Wiesbaden,HESSEN,6,1,1,55545
+Erlangen,BAYERN,5,0,0,
+Leipzig,SACHSEN,5,0,0,
+Bonn,NORDRHEIN_WESTFALEN,4,2,1,65000
+"Karlsruhe, Baden",BADEN_WUERTTEMBERG,4,0,0,
+Manching,BAYERN,4,0,2,64500
+Dresden,SACHSEN,3,0,0,
+Duisburg,NORDRHEIN_WESTFALEN,3,0,1,60000
+"Eschborn, Taunus",HESSEN,3,0,0,
+"Essen, Ruhr",NORDRHEIN_WESTFALEN,3,2,0,
+Herford,NORDRHEIN_WESTFALEN,3,1,0,
+"Kassel, Hessen",HESSEN,3,1,0,
+Mannheim,BADEN_WUERTTEMBERG,3,0,1,50000
+"Nürnberg, Mittelfranken",BAYERN,3,1,0,
+Osnabrück,NIEDERSACHSEN,3,1,2,59500
+Ratingen,NORDRHEIN_WESTFALEN,3,3,0,
+Sindelfingen,BADEN_WUERTTEMBERG,3,0,0,
+"Ansbach, Mittelfranken",BAYERN,2,0,0,
+Bad Ems,RHEINLAND_PFALZ,2,0,0,
+Biberach an der Riß,BADEN_WUERTTEMBERG,2,0,0,
+Bielefeld,NORDRHEIN_WESTFALEN,2,0,0,
+Bochum,NORDRHEIN_WESTFALEN,2,1,0,
+Bönen,NORDRHEIN_WESTFALEN,2,0,0,
+"Chemnitz, Sachsen",SACHSEN,2,1,1,55000
+Coburg,BAYERN,2,1,0,
+Dortmund,NORDRHEIN_WESTFALEN,2,2,0,
+Garching bei München,BAYERN,2,0,0,
+"Hagen, Westfalen",NORDRHEIN_WESTFALEN,2,1,0,
+"Heidelberg, Neckar",BADEN_WUERTTEMBERG,2,1,0,
+Kiel,SCHLESWIG_HOLSTEIN,2,1,1,40000
+Mainz am Rhein,RHEINLAND_PFALZ,2,0,0,
+Neuss,NORDRHEIN_WESTFALEN,2,1,1,80000
+Nördlingen,BAYERN,2,0,0,
+Oberkochen,BADEN_WUERTTEMBERG,2,0,1,70000
+Saarbrücken,SAARLAND,2,0,0,
+"Taufkirchen, Kreis München",BAYERN,2,0,1,60000
+"Ulm, Donau",BADEN_WUERTTEMBERG,2,1,0,
+Versmold,NORDRHEIN_WESTFALEN,2,0,0,
+Weil der Stadt,BADEN_WUERTTEMBERG,2,1,2,52500
