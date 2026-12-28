@@ -1,0 +1,9 @@
+stage_order,stage,grain,records,pct_of_previous,pct_of_first,dropped,grain_changes_here
+1,rows_read,posting-run,74049,,100.0,,False
+2,distinct_postings,posting-run,67499,91.2,91.2,6550,False
+3,title_in_scope,posting-run,12401,18.4,16.7,55098,False
+4,in_germany,posting-run,8962,72.3,12.1,3439,False
+5,latest_snapshot,posting,700,7.8,0.9,8262,True
+6,still_advertised,posting,371,53.0,0.5,329,False
+7,deduplicated,posting,352,94.9,0.5,19,False
+8,with_description,posting,352,100.0,0.5,0,False
