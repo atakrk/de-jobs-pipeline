@@ -1,0 +1,21 @@
+skill_key,display_name,category,postings_with_salary,median_salary_from,median_salary_to,min_salary_from,max_salary_to
+dbt,dbt,transformation,3,70000,85000,65000,95000
+java,Java,language,3,70000,85000,58000,90000
+gcp,Google Cloud,cloud,4,67500,86500,58000,95000
+azure,Azure,cloud,14,65000,80000,50000,90000
+databricks,Databricks,platform,9,65000,81000,50000,90000
+fabric,Microsoft Fabric,platform,3,65000,88000,65000,90000
+kafka,Kafka,streaming,3,65000,85000,58000,88000
+lakehouse,Data Lake / Lakehouse,concept,7,65000,81000,50000,90000
+sap,SAP,platform,5,65000,82000,56000,90000
+spark,Spark,processing,8,65000,83000,50000,90000
+warehouse,Data Warehouse,concept,7,65000,80000,50000,95000
+etl,ETL / ELT,concept,20,62500,79813,50000,95000
+aws,AWS,cloud,5,60000,80000,55000,88000
+datafactory,Azure Data Factory,orchestration,4,60000,77000,50000,81000
+powerbi,Power BI,bi,8,60000,77000,50000,95000
+python,Python,language,15,60000,79000,40000,95000
+sql,SQL,language,15,60000,80000,40000,95000
+terraform,Terraform,platform,3,55000,75000,55000,90000
+sqlserver,SQL Server,database,5,54000,75000,50000,79000
+docker,Docker,platform,3,50000,70000,40000,85000
