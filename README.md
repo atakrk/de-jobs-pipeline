@@ -19,17 +19,17 @@ so any number here can be traced back to the run that produced it.
 
 <!-- FINDINGS:START -->
 
-*Postings still being advertised across the 7 daily runs from 2026-12-26 to 2027-01-01. A posting leaves these figures once the sources stop listing it, so this is what the market is asking for now rather than one morning's sample.*
+*Postings still being advertised across the 7 daily runs from 2026-12-27 to 2027-01-02. A posting leaves these figures once the sources stop listing it, so this is what the market is asking for now rather than one morning's sample.*
 
-**352 postings** after scope filtering, location validation and deduplication; **352** of them carry a description long enough to read requirements from. Every percentage on this page is a share of those 352.
+**351 postings** after scope filtering, location validation and deduplication; **351** of them carry a description long enough to read requirements from. Every percentage on this page is a share of those 351.
 
 ### Cloud platforms
 
 | | share of postings |
 | --- | --- |
-| Azure | 38.1% |
+| Azure | 37.9% |
 | AWS | 20.2% |
-| Google Cloud | 12.8% |
+| Google Cloud | 12.3% |
 
 Azure appears **1.9×** as often as AWS.
 
@@ -39,22 +39,22 @@ Stages in the order the pipeline applies them. The last row is the denominator a
 
 | stage | unit | records | of previous | of rows read |
 | --- | --- | ---: | ---: | ---: |
-| rows read | posting-run | 76,579 | — | 100.0% |
-| distinct postings | posting-run | 69,645 | 90.9% | 90.9% |
-| title in scope | posting-run | 12,804 | 18.4% | 16.7% |
-| in germany | posting-run | 9,258 | 72.3% | 12.1% |
-| latest snapshot | posting | 683 | 7.4% \* | 0.9% |
-| still advertised | posting | 368 | 53.9% | 0.5% |
-| deduplicated | posting | 352 | 95.7% | 0.5% |
-| with description | posting | 352 | 100.0% | 0.5% |
+| rows read | posting-run | 76,476 | — | 100.0% |
+| distinct postings | posting-run | 69,527 | 90.9% | 90.9% |
+| title in scope | posting-run | 12,772 | 18.4% | 16.7% |
+| in germany | posting-run | 9,249 | 72.4% | 12.1% |
+| latest snapshot | posting | 662 | 7.2% \* | 0.9% |
+| still advertised | posting | 367 | 55.4% | 0.5% |
+| deduplicated | posting | 351 | 95.6% | 0.5% |
+| with description | posting | 351 | 100.0% | 0.5% |
 
-\* The unit changes at **latest snapshot**: the several daily records of one posting collapse into one. Nothing is rejected there, so 7.4% is that collapse and not a survival rate.
+\* The unit changes at **latest snapshot**: the several daily records of one posting collapse into one. Nothing is rejected there, so 7.2% is that collapse and not a survival rate.
 
 ### Language requirement
 
 | requires German | mentions English, no German requirement | neither stated |
 | --- | --- | --- |
-| **40.1%** | **35.5%** | **24.4%** |
+| **39.9%** | **35.6%** | **24.5%** |
 
 <!-- FINDINGS:END -->
 
